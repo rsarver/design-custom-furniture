@@ -1,6 +1,6 @@
 interface:
   display_name: Custom Furniture Studio
-  short_description: "Design furniture, find skilled makers and compare quotes"
+  short_description: "Design furniture, check structure, find makers and compare quotes"
   default_prompt: Use $design-custom-furniture to design a piece for this room, starting
     with the photos and the way I use the space.
   icon_small: assets/icon.svg
