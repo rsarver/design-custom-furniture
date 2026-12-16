@@ -1,5 +1,7 @@
 # Custom Furniture Studio
 
+Developed by Ryan Sarver
+
 Design a piece of furniture for a specific space, check how it works, and give a workshop enough information to price it. Use the whole process or start with a single question.
 
 > I want a record cabinet for this alcove. Here are photos from both sides of the room and the dimensions of my amplifier. Give me two design directions. Show me where the cables go and how I can reach them.
@@ -22,11 +24,20 @@ For a single project, put the skill folder under that project's `.agents/skills/
 | Style | Use my photos to identify three details worth repeating. Compare two silhouettes from the same viewpoint. |
 | Fit | Check the drawer with the chair tucked in and the charging lid open. Show the tightest gap and what to measure. |
 | Technical design | Give me a dimensioned plan, front and rear views and a section through the busiest part. Mark provisional dimensions. |
+| Find a builder | Who has built a cabinet with a tambour door like mine? Show me the closest projects and who actually made them. |
 | Workshop brief | Prepare a short brief for a remote quote. Keep my budget private and invite a simpler construction. |
 | Buying | Compare the delivered cost, lead time and exclusions of these two offers. What would standard legs save? |
 | Presentation | Create a public set from the approved design. Use descriptive headings and remove private project details. |
 
-The [skill](SKILL.md) coordinates [fit and services](references/fit-and-services.md), [visuals and handoff](references/visuals-and-handoff.md) and [makers and quotes](references/makers-and-quotes.md). Image generation, CAD, web research and communications depend on tools in the host environment.
+The [skill](SKILL.md) covers [fit and services](references/fit-and-services.md), [visuals and handoff](references/visuals-and-handoff.md), [workshop sourcing](references/workshop-sourcing.md) and [makers and quotes](references/makers-and-quotes.md). Image generation, CAD, web research and communications depend on tools in the host environment.
+
+## Find a workshop
+
+> Use $design-custom-furniture to find someone to make one walnut record cabinet from my drawings. The tambour door needs to slide around the corner. I’m in Utrecht, Netherlands, and can assemble it myself.
+
+The skill asks whether to search **locally, remotely or both** if you haven't already specified a preference. It looks for completed pieces that demonstrate the difficult details, checks whether the workshop accepts your kind of commission and looks into delivery or installation at your destination.
+
+With web access, you get a shortlist with links to comparable builds, the reason each maker fits and a question to resolve any important uncertainty. Promising leads with missing evidence appear separately. You decide whom to contact.
 
 ## Try a fit check
 

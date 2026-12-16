@@ -6,9 +6,9 @@
 - Build a private estimate when useful. Separate materials and yield, workshop hours and rate assumptions, metalwork, finish, hardware, electrics, design/setup, packing, shipping, taxes and installation. Show low and high drivers. Ground local inputs in current evidence, label estimates and avoid false precision. Never infer the maker's margin.
 - Identify two simplifications with disproportionate savings. A workshop's existing base profile in a sampled dark finish, a flat reeded insert in a plain curved frame, or a fixed shelf behind a damped flap can preserve the effect. Compare appearance, performance, cost and timing. Retain the defining detail.
 
-## Find and qualify makers
+## Work with a maker
 
-Research only the requested markets. Try local terms for bespoke joinery, the relevant furniture type, finishing and export. Verify each workshop's location, matching completed work, contact channel and delivery claims against primary sources. Distinguish office, showroom and actual production location. For local searches check realistic travel time when requested. Link the specific project that justifies each recommendation. Record what remains unconfirmed and any constraint that rules a candidate out. Never infer a country from a name or language.
+For new candidates, follow [workshop sourcing](workshop-sourcing.md). Carry the closest comparable build and the biggest unresolved question into the first enquiry. Establish feasibility before requesting a detailed quote.
 
 For an existing conversation, consult the relevant correspondence if available. Match the company, sender, sign-off, scope, revision, channel and latest question. Mark a supplier's promises separately from advertised policies. Distinguish a draft from an enquiry sent, a quotation, an accepted order and a production slot.
 
